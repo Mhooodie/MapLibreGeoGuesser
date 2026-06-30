@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Map tile files
+*.mbtiles
+*.pmtiles
+*.pbf
+
+# .NET build output
+bin/
+obj/
+dist/
+node_modules/

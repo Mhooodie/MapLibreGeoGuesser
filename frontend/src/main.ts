@@ -15,7 +15,7 @@ let actualMarker: maplibregl.Marker | null = null;
 
 const map = new maplibregl.Map({
   container: "map",
-  style: "https://demotiles.maplibre.org/globe.json",
+  style: "https://demotiles.maplibre.org/globe.json", // Base map if TileSet Not Loaded
   attributionControl: false,
   center: [0, 0],
   zoom: 2
